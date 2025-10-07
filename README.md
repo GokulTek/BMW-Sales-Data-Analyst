@@ -45,10 +45,5 @@ The dashboard is structured to allow for deep-dive analysis across several key a
 ## 🤝 Support and Contact
 
 For questions, issues, or requests for modifications to the dashboard, please contact:
-Team:
 * **Gokul R**
 * **Email: gokult832@gmail.com**
-* **Gowtham S**
-* **Email: mksgowtham43@gmail.com**
-* **Daniel S**
-* **Email: danielsebasthiyan@gmail.com**
